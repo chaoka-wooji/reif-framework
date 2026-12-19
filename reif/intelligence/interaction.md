@@ -1,3 +1,5 @@
-# interaction
-构建状态转换表、事件顺序、反馈与异常路径；覆盖键盘及权限拒绝。
-输出：方法、证据 ID、实验条件、结果、限制及可复现步骤。
+# Interaction analysis
+
+Build a state transition table. Record event order, feedback, and error paths. Include keyboard input and permission denials.
+
+Report the method, evidence IDs, experimental conditions, results, limitations, and steps to reproduce the findings.

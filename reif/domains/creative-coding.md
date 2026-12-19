@@ -1,13 +1,31 @@
-# 创意编程与生成式设计
-## 研究范围
-随机种子、噪声、粒子、参数化。
-## 输入与方法
-输入目标版本、授权样本、目标行为、运行环境和验收阈值。固定种子重现实验；扫描参数范围并记录边界行为。先记录基线，至少重复关键实验，保留反例；无法访问原产品则标记对照缺失。
-## 工具候选
-p5.js、Three.js。先检查是否实际可用及版本，不自动安装；缺失时采用可验证替代方案。
-## 输出
-领域行为规格、候选技术架构、实验记录、独立实现方案、测试结果与未解决差异。
-## 验收
-可复现性、参数稳定性、视觉多样性。在实现前定义测试数据、测量方法及阈值；实际测量后给出 pass/fail/not-run，审美判断独立标记。
-## 归档
-将可复用结论关联证据与测试；记录适用版本、许可证、失败条件。
+# Creative coding and generative design
+
+## Scope
+
+Random seeds, noise, particles, parametric design.
+
+## Inputs and method
+
+Identify the target version, authorized samples, expected behavior, environment, and acceptance thresholds. Record a baseline first. If the original product is unavailable, flag the missing comparison.
+
+Fix the seed to reproduce each trial. Sweep the parameter range and record behavior at the boundaries. Repeat key experiments and retain counterexamples.
+
+## Candidate tools
+
+p5.js, Three.js.
+
+Check availability and versions before use. Do not install tools automatically. If a tool is missing, choose an alternative whose results you can verify.
+
+## Deliverables
+
+Provide a behavior specification, a proposed architecture, experiment records, an independent implementation plan, test results, and unresolved discrepancies.
+
+## Acceptance criteria
+
+Define test data, measurement methods, and thresholds before implementation. Assess reproducibility, stability under parameter changes, and visual diversity.
+
+Record `pass` or `fail` based on actual results. Mark unexecuted tests `not-run`. Report aesthetic judgments separately.
+
+## Archiving
+
+Link reusable findings to evidence and tests. Record applicable versions, licenses, and failure conditions.

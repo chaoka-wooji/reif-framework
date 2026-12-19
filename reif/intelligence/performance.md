@@ -1,3 +1,5 @@
-# performance
-固定硬件、版本、样本、预热；记录中位数与尾部延迟及内存，禁止跨环境直接比较。
-输出：方法、证据 ID、实验条件、结果、限制及可复现步骤。
+# Performance analysis
+
+Keep hardware, versions, samples, and warm-up procedures constant. Record median and tail latency along with memory usage. Avoid direct comparisons across different environments.
+
+Report the method, evidence IDs, experimental conditions, results, limitations, and steps to reproduce the findings.

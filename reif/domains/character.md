@@ -1,13 +1,31 @@
-# 角色 IP 与数字角色
-## 研究范围
-形态语法、比例、绑定、表情。
-## 输入与方法
-输入目标版本、授权样本、目标行为、运行环境和验收阈值。建立多视角比例表与骨骼约束；测试极端姿态。先记录基线，至少重复关键实验，保留反例；无法访问原产品则标记对照缺失。
-## 工具候选
-Blender、图像分析。先检查是否实际可用及版本，不自动安装；缺失时采用可验证替代方案。
-## 输出
-领域行为规格、候选技术架构、实验记录、独立实现方案、测试结果与未解决差异。
-## 验收
-轮廓一致性、穿插、关节变形。在实现前定义测试数据、测量方法及阈值；实际测量后给出 pass/fail/not-run，审美判断独立标记。
-## 归档
-将可复用结论关联证据与测试；记录适用版本、许可证、失败条件。
+# Character design and digital characters
+
+## Scope
+
+Shape language, proportions, rigging, facial expressions.
+
+## Inputs and method
+
+Identify the target version, authorized samples, expected behavior, environment, and acceptance thresholds. Record a baseline first. If the original product is unavailable, flag the missing comparison.
+
+Tabulate proportions across multiple views and define skeletal constraints. Test extreme poses. Repeat key experiments and retain counterexamples.
+
+## Candidate tools
+
+Blender, image analysis tools.
+
+Check availability and versions before use. Do not install tools automatically. If a tool is missing, choose an alternative whose results you can verify.
+
+## Deliverables
+
+Provide a behavior specification, a proposed architecture, experiment records, an independent implementation plan, test results, and unresolved discrepancies.
+
+## Acceptance criteria
+
+Define test data, measurement methods, and thresholds before implementation. Check silhouette consistency, mesh intersections, and joint deformation.
+
+Record `pass` or `fail` based on actual results. Mark unexecuted tests `not-run`. Report aesthetic judgments separately.
+
+## Archiving
+
+Link reusable findings to evidence and tests. Record applicable versions, licenses, and failure conditions.

@@ -1,11 +1,27 @@
-# 研发报告
-- 目标 / 授权 / 范围 / 模式 / 深度 / 版本：
-- 环境 / 工具实测 / 预算 / 假设：
-## 证据表
-ID | 来源与日期 | 观察 | 状态 | 限制
-## 行为规格与候选架构
-## 实验与技术选型
-## 实现与运行方法
-## 测试结果与差异
-## 阻塞、风险及未验证事项
-## 归档清单与后续建议
+# Research and development report
+
+| Project details | Value |
+| --- | --- |
+| Goal and scope | |
+| Authorization | |
+| Mode, depth, and target version | |
+| Environment and tools tested | |
+| Budget and assumptions | |
+
+## Evidence
+
+| ID | Source and date | Observation | Status | Limitations |
+| --- | --- | --- | --- | --- |
+| | | | | |
+
+## Behavior specification and candidate architecture
+
+## Experiments and technical decisions
+
+## Implementation and run instructions
+
+## Test results and discrepancies
+
+## Blockers, risks, and open questions
+
+## Archived resources and next steps

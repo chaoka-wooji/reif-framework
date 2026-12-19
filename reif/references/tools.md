@@ -1,21 +1,25 @@
-# 初始工具注册表
-以下仅为候选，不代表已安装。每次记录版本、可用性、权限、失败原因及替代工具。
-- UX/UI 与交互: Playwright、浏览器开发工具
-- 品牌与视觉系统: SVG、图像分析
-- 设计系统与工程化: Figma MCP、Storybook
-- 图形编辑器与画布: Canvas、SVG、Playwright
-- MG 动画与动画引擎: GSAP、Remotion、FFmpeg
-- 创意编程与生成式设计: p5.js、Three.js
-- 节点式程序化系统: Python、图算法库
-- 创意前端与沉浸式网页: GSAP、Lighthouse、Playwright
-- 三维建模与渲染: Blender Python、Three.js
-- 角色 IP 与数字角色: Blender、图像分析
-- 数字影视与视觉叙事: FFmpeg、Blender
-- 音视频与多媒体: FFmpeg、ffprobe
-- 空间计算与沉浸式体验: WebXR、Unity
-- AI Agent 与智能应用: MCP、Agent SDK
-- AIGC 与多模态: ComfyUI、模型 API
-- 自动化与工具集成: n8n、MCP、API
-- Web 与 SaaS 架构: Playwright、数据库测试工具
-- 桌面与系统能力: Electron、Tauri、系统日志
-- 数据可视化与计算: D3.js、Python
+# Tool registry
+
+Check availability for each task. For every candidate you try, record the version, availability, permissions, any reason for failure, and fallback options.
+
+| Domain | Candidate tools |
+| --- | --- |
+| [UX, UI, and interaction design](../domains/ux-ui.md) | Playwright, browser developer tools |
+| [Brand identity and visual systems](../domains/brand.md) | SVG, image analysis tools |
+| [Design systems and engineering](../domains/design-system.md) | Figma MCP, Storybook |
+| [Graphics editors and canvas engines](../domains/canvas.md) | Canvas, SVG, Playwright |
+| [Motion graphics and animation engines](../domains/motion.md) | GSAP, Remotion, FFmpeg |
+| [Creative coding and generative design](../domains/creative-coding.md) | p5.js, Three.js |
+| [Procedural node systems](../domains/nodes.md) | Python, graph algorithm libraries |
+| [Creative front-end development and immersive websites](../domains/creative-web.md) | GSAP, Lighthouse, Playwright |
+| [3D modeling and rendering](../domains/3d.md) | Blender Python API, Three.js |
+| [Character design and digital characters](../domains/character.md) | Blender, image analysis tools |
+| [Film and visual storytelling](../domains/cinematic.md) | FFmpeg, Blender |
+| [Audio, video, and multimedia processing](../domains/media.md) | FFmpeg, ffprobe |
+| [Spatial computing and immersive experiences](../domains/spatial.md) | WebXR, Unity |
+| [AI agents and intelligent applications](../domains/agent.md) | MCP, agent SDKs |
+| [Generative AI and multimodal systems](../domains/aigc.md) | ComfyUI, model APIs |
+| [Automation and tool integration](../domains/automation.md) | n8n, MCP, APIs |
+| [Web and SaaS architecture](../domains/saas.md) | Playwright, database testing tools |
+| [Desktop applications and system integration](../domains/desktop.md) | Electron, Tauri, system logs |
+| [Data visualization and analysis](../domains/data-viz.md) | D3.js, Python |

@@ -1,31 +1,34 @@
-# reif-framework
-REIF — Adaptive Reverse Engineering &amp; Innovation Framework.
+# REIF v1.0
 
-## REIF v1.0 · 自适应逆向工程与创新研发框架
+**Adaptive Reverse Engineering & Innovation Framework**
 
-REIF 将公开资料和授权样本整理为可验证的行为规格，支持逆向研究、独立重构、跨领域融合和原创研发。一个 [Skill 入口](reif/SKILL.md) 按需调用 [19 个专业模块](reif/references/router.md) 和 [6 项横向研究方法](reif/intelligence/)。
+REIF helps an AI agent turn public documentation and authorized samples into testable specifications for how a product behaves. Use it to analyze a design, implement a feature independently, combine ideas from several products, or prototype an original solution.
 
-## 快速开始
+A single [Skill entry point](reif/SKILL.md) loads the relevant [domain modules](reif/references/router.md) and [research methods](reif/intelligence/) on demand. Version 1.0 includes 19 domains and six methods.
 
-1. 将完整的 [reif/](reif/) 目录复制到宿主支持的技能目录，保留目录名及内部结构。也可直接让支持文件读取的 Agent 读取 `reif/SKILL.md`。
-2. 给出研究对象、目标和交付要求。例如「使用 REIF 分析这段原创动画的运动节奏，标注跨镜头共享元素，列出可复现的实验和仍需确认的假设。」
-3. 需要本地存储时，在仓库根目录使用 Python 3.9 或更高版本运行以下命令。
+## Quick start
+
+1. Copy the entire [reif/](reif/) directory into your agent's skills directory. Keep the folder name and internal structure intact. If your agent can read files directly, you can also ask it to read `reif/SKILL.md`.
+2. Describe the subject, goal, and expected deliverable. Try the example below with an animation you created.
+3. If you need persistent storage, run the commands below from the repository root with Python 3.9 or later.
+
+> Use REIF to analyze the pacing of my animation. Identify elements that carry over between shots. List experiments I can reproduce and flag any assumptions that still need testing.
 
 ```bash
 python3 reif/scripts/reif.py init
 python3 reif/scripts/reif.py validate
 python3 reif/scripts/reif.py index
-python3 reif/scripts/reif.py search 动画
+python3 reif/scripts/reif.py search animation
 ```
 
-脚本负责目录初始化、元数据校验、索引和检索。研究与归档由宿主 Agent 执行。详见[研究流程](reif/references/core.md)、[资源管理](reif/references/resources.md)和[报告模板](reif/templates/report.md)。
+The script creates local directories, validates metadata, builds an index, and searches records. The host agent conducts the research and saves the results. See the [research workflow](reif/references/core.md), [resource guide](reif/references/resources.md), and [report template](reif/templates/report.md).
 
-## 数据与凭据
+## Data and credentials
 
-- 用户资源默认存放在 `~/.reif/v1/`。自定义 `--root` 时请选择仓库外的个人目录。不要提交用户画像、知识库、研究证据、原始样本或私有工程资产。
-- 使用宿主的凭据管理功能或环境变量传入密钥。提交前用 `git status --short` 和 `git diff --cached` 核对路径与内容。
-- [忽略规则](.gitignore)按路径匹配，无法识别写入源码或文档的密钥，也不会取消跟踪已提交的文件。
+- REIF stores user data in `~/.reif/v1/` by default. If you set `--root`, choose a private directory outside this repository. Keep profiles, knowledge bases, research evidence, raw samples, and private project assets out of version control.
+- Supply keys through your host's credential manager or environment variables. Before committing, check the paths with `git status --short` and review the contents with `git diff --cached`.
+- [Git ignore rules](.gitignore) match paths. They cannot detect secrets embedded in source code or documentation, and they do not remove files that Git already tracks.
 
-## 许可证
+## License
 
 [Apache License 2.0](LICENSE)

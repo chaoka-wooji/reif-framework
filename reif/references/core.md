@@ -1,13 +1,26 @@
-# 通用流程（十阶段）
-每阶段输出到任务报告，允许按目标裁剪并说明原因。
-1. 定义：目标、范围、授权、交付、预算、平台、停止条件。
-2. 产品研究：用户任务、功能清单、版本、公开资料及基线。
-3. 行为分析：控制变量，记录输入、输出、状态、边界及重复实验。
-4. 技术研究：优先官方文档、公开源码及可复现实验；记录来源、版本、许可、日期。
-5. 架构推导：模块图、数据流、接口、候选假设；事实与推断分开。
-6. 原理与选型：至少比较合理替代实现，记录取舍、风险、成本和验证计划。
-7. 独立实现：先最小可运行切片，再增量开发；提供安装、运行、依赖锁定与测试。
-8. 对照验证：同输入、同环境、同指标；记录原始结果和差异，不把视觉相似等同于功能等效。
-9. 迭代：按影响排序差异，修复后回归；默认最多三轮，超出预算或无法验证则报告阻塞。
-10. 交付归档：报告、工程、测试、证据索引、限制、复现命令；候选知识审核后才升级为已验证。
-证据状态：observed（直接观察）、documented（有来源）、hypothesis（推断）、verified（可复现实验支持）、rejected（被反证）。每项结论引用证据 ID；无证据不得声称原产品内部实现。
+# Research workflow
+
+Record each stage in the project report. Adapt the workflow to the goal and explain any omissions.
+
+1. **Define the task.** Specify the goal, scope, authorization, deliverables, budget, platform, and stopping conditions.
+2. **Study the product.** Identify user tasks, features, versions, public references, and a baseline.
+3. **Observe behavior.** Control variables. Record inputs, outputs, states, boundary conditions, and results from repeated trials.
+4. **Investigate the technology.** Prioritize official documentation, public source code, and reproducible experiments. Record sources, versions, licenses, and dates.
+5. **Propose an architecture.** Map modules, data flows, and interfaces. Distinguish observed facts from hypotheses.
+6. **Compare approaches.** Explain the underlying principles and compare plausible implementations. Document trade-offs, risks, costs, and the validation plan.
+7. **Implement independently.** Start with the smallest working version and expand incrementally. Include installation and run instructions, pinned dependencies, and tests.
+8. **Compare results.** Use the same inputs, environment, and metrics. Keep raw results and discrepancies. Visual similarity alone cannot establish functional equivalence.
+9. **Iterate.** Prioritize discrepancies by impact and rerun regression tests after fixes. Limit iteration to three rounds by default. Report blockers if the budget runs out or verification becomes impossible.
+10. **Deliver and archive.** Provide the report, project files, tests, evidence index, limitations, and reproduction commands. Review provisional findings before marking them as verified.
+
+## Evidence status
+
+| Status | Meaning |
+| --- | --- |
+| `observed` | Directly observed behavior |
+| `documented` | A source supports the claim |
+| `hypothesis` | An inference awaiting verification |
+| `verified` | Reproducible experiments support the claim |
+| `rejected` | Evidence contradicts the claim |
+
+Cite evidence IDs for each conclusion. Make claims about the original product's internals only when evidence supports them.

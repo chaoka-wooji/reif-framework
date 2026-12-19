@@ -1,13 +1,31 @@
-# 数字影视与视觉叙事
-## 研究范围
-分镜、镜头、节奏、连续性。
-## 输入与方法
-输入目标版本、授权样本、目标行为、运行环境和验收阈值。标注镜头边界、运动方向和叙事节拍；构建原创分镜。先记录基线，至少重复关键实验，保留反例；无法访问原产品则标记对照缺失。
-## 工具候选
-FFmpeg、Blender。先检查是否实际可用及版本，不自动安装；缺失时采用可验证替代方案。
-## 输出
-领域行为规格、候选技术架构、实验记录、独立实现方案、测试结果与未解决差异。
-## 验收
-镜头连续性、叙事清晰度、人工评审。在实现前定义测试数据、测量方法及阈值；实际测量后给出 pass/fail/not-run，审美判断独立标记。
-## 归档
-将可复用结论关联证据与测试；记录适用版本、许可证、失败条件。
+# Film and visual storytelling
+
+## Scope
+
+Storyboards, shots, pacing, continuity.
+
+## Inputs and method
+
+Identify the target version, authorized samples, expected behavior, environment, and acceptance thresholds. Record a baseline first. If the original product is unavailable, flag the missing comparison.
+
+Mark shot boundaries, motion direction, and narrative beats. Develop an original storyboard. Repeat key experiments and retain counterexamples.
+
+## Candidate tools
+
+FFmpeg, Blender.
+
+Check availability and versions before use. Do not install tools automatically. If a tool is missing, choose an alternative whose results you can verify.
+
+## Deliverables
+
+Provide a behavior specification, a proposed architecture, experiment records, an independent implementation plan, test results, and unresolved discrepancies.
+
+## Acceptance criteria
+
+Define test data, measurement methods, and thresholds before implementation. Have a reviewer assess continuity between shots and narrative clarity.
+
+Record `pass` or `fail` based on actual results. Mark unexecuted tests `not-run`. Report aesthetic judgments separately.
+
+## Archiving
+
+Link reusable findings to evidence and tests. Record applicable versions, licenses, and failure conditions.

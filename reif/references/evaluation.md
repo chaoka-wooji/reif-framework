@@ -1,2 +1,13 @@
-# 验收协议
-预先定义每项指标的输入、基线、阈值、环境、测量方法。功能关键路径与权限负向测试优先；视觉、交互、性能、可访问性按领域选择。每条记录包含 test_id、预期、实际、证据、pass/fail/not-run。未执行不能计入通过率。报告通过数/实际执行数及未执行数。没有原产品基线时只能验证独立实现，不声明等效。审美、原创性和法律风险需人工审核；相似度不是原创性证明。
+# Acceptance testing
+
+Before testing, define the inputs, baseline, threshold, environment, and measurement method for each metric. Prioritize critical user paths and tests that confirm unauthorized operations are denied. Add visual, interaction, performance, and accessibility checks as appropriate for the domain.
+
+Record each test using these fields.
+
+| Test ID (`test_id`) | Expected result | Actual result | Evidence | Status |
+| --- | --- | --- | --- | --- |
+| | | | | `pass` / `fail` / `not-run` |
+
+Report the number passed out of the number executed. Report unexecuted tests separately and exclude them from the pass rate.
+
+Without a baseline from the original product, limit conclusions to the independent implementation. Leave equivalence unverified. Aesthetics, originality, and legal risks require human review. A similarity score cannot establish originality.

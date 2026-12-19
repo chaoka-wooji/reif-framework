@@ -1,11 +1,33 @@
-# 持久化与演进
-安装目录只读；用户目录独立。默认 ~/.reif/v1，可由用户指定。每个用户/工作区独立根目录，不自动同步或跨用户检索。初始化不要求联网。
-- knowledge：技术原理及设计规则；verified 需证据和测试。
-- tools：实际工具能力、版本、权限、替代方案；每次任务重新探测。
-- cases：研究报告、失败经验、复现步骤。
-- evaluation：测试规格、基准与结果。
-- evidence：来源链接、授权截图或实验记录；避免秘密、个人数据及无权复制的素材。
-- assets：独立代码、模板、算法；记录许可证、依赖及测试。
-- profile：用户明确提供或确认的偏好、环境、质量标准；不推断敏感属性。
-资源元数据 JSON：id,title,summary,tags,status,source_refs,test_refs,version,updated_at,license。正文可用同名 Markdown 或独立工程路径；相对路径限定在用户根目录。索引脚本仅索引 JSON 元数据，不自动读取源码或私人文件。
-任务开始：搜索关键词，检查版本与适用范围；过时记录降级候选。任务结束：在授权范围内写入新记录，不覆盖旧版本；失败记录保留。verified 必须有可复核证据和通过测试，脚本只能校验字段，实际真实性由执行者审核。用户偏好与事实分离。核心及专业模块更新仅提出补丁，由用户审核。无持久化权限时降级为当前任务内复用。
+# Persistent resources
+
+Treat the installation directory as read-only. Store user data separately in `~/.reif/v1/` or a user-selected location. Give each user or workspace a separate root. Do not synchronize automatically or search across users. Initialization works offline.
+
+## Resource directories
+
+| Directory | Contents and rules |
+| --- | --- |
+| `knowledge/` | Technical principles and design rules. Verified findings require evidence and tests. |
+| `tools/` | Actual capabilities, versions, permissions, and alternatives. Recheck availability for each task. |
+| `cases/` | Research reports, lessons from failures, and reproduction steps. |
+| `evaluation/` | Test specifications, benchmarks, and results. |
+| `evidence/` | Source links, authorized screenshots, or experiment logs. Exclude secrets, personal data, and material you lack permission to copy. |
+| `assets/` | Independently developed code, templates, and algorithms. Record licenses, dependencies, and tests. |
+| `profile/` | Preferences, environments, and quality standards the user explicitly provided or confirmed. Never infer sensitive attributes. |
+
+## Record format
+
+Each JSON metadata record needs these fields.
+
+```text
+id, title, summary, tags, status, source_refs, test_refs, version, updated_at, license
+```
+
+Store the body in a Markdown file with the same base name or in a separate project directory. Keep relative paths within the user's data root. The indexer scans JSON files in the resource directories as metadata. Keep unrelated JSON files, source code, and private documents outside those directories.
+
+## Reuse and review
+
+- At the start of a task, search by keyword and check each record's version and scope. Treat stale findings as provisional.
+- At the end, add new records within the authorized scope. Preserve older versions and failed experiments.
+- Assign `verified` only after reviewing the evidence and confirming that the relevant tests passed. The script checks fields. The person or agent conducting the research must assess the underlying claims.
+- Keep preferences separate from facts. Propose patches to core rules and domain modules for user review.
+- If persistent storage is unavailable, limit reuse to the current task.

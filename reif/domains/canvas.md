@@ -1,13 +1,31 @@
-# 图形编辑器与画布
-## 研究范围
-路径、图层、坐标变换、撤销重做。
-## 输入与方法
-输入目标版本、授权样本、目标行为、运行环境和验收阈值。测试缩放下坐标映射、选择命中、布尔运算和历史栈。先记录基线，至少重复关键实验，保留反例；无法访问原产品则标记对照缺失。
-## 工具候选
-Canvas、SVG、Playwright。先检查是否实际可用及版本，不自动安装；缺失时采用可验证替代方案。
-## 输出
-领域行为规格、候选技术架构、实验记录、独立实现方案、测试结果与未解决差异。
-## 验收
-坐标误差、撤销一致性、帧耗时。在实现前定义测试数据、测量方法及阈值；实际测量后给出 pass/fail/not-run，审美判断独立标记。
-## 归档
-将可复用结论关联证据与测试；记录适用版本、许可证、失败条件。
+# Graphics editors and canvas engines
+
+## Scope
+
+Paths, layers, coordinate transforms, undo and redo.
+
+## Inputs and method
+
+Identify the target version, authorized samples, expected behavior, environment, and acceptance thresholds. Record a baseline first. If the original product is unavailable, flag the missing comparison.
+
+At different zoom levels, test coordinate mapping, selection hit testing, Boolean operations, and the history stack. Repeat key experiments and retain counterexamples.
+
+## Candidate tools
+
+Canvas, SVG, Playwright.
+
+Check availability and versions before use. Do not install tools automatically. If a tool is missing, choose an alternative whose results you can verify.
+
+## Deliverables
+
+Provide a behavior specification, a proposed architecture, experiment records, an independent implementation plan, test results, and unresolved discrepancies.
+
+## Acceptance criteria
+
+Define test data, measurement methods, and thresholds before implementation. Measure coordinate error and frame time. Verify that undo consistently restores the previous state.
+
+Record `pass` or `fail` based on actual results. Mark unexecuted tests `not-run`. Report aesthetic judgments separately.
+
+## Archiving
+
+Link reusable findings to evidence and tests. Record applicable versions, licenses, and failure conditions.

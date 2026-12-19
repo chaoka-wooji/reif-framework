@@ -1,3 +1,5 @@
-# algorithm
-建立输入输出模型、边界条件、复杂度；用已知答案及反例验证候选算法。
-输出：方法、证据 ID、实验条件、结果、限制及可复现步骤。
+# Algorithm analysis
+
+Model inputs, outputs, boundary conditions, and computational complexity. Test candidate algorithms against known results and counterexamples.
+
+Report the method, evidence IDs, experimental conditions, results, limitations, and steps to reproduce the findings.

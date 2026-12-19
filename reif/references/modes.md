@@ -1,6 +1,24 @@
-# 模式与深度
-- Reverse Analysis：只研究，交付证据化规格、候选架构及实验，不默认开发。
-- Reconstruction：基于行为规格独立实现，交付可运行工程和差异测试。
-- Fusion：建立多产品能力矩阵，解决接口冲突，交付原创组合方案与集成测试。
-- Innovation：从用户问题出发，提出替代方案，验证价值与可行性，交付原创原型。
-深度：L1 视觉；L2 交互；L3 功能；L4 架构；L5 核心算法或引擎。默认按目标选择最低足够深度；L4/L5 对闭源产品只承诺候选等效实现，不承诺识别真实内部架构。每个层级分别报告证据与完成度。
+# Modes and depth
+
+## Select a mode
+
+| Mode | Approach | Deliverables |
+| --- | --- | --- |
+| Reverse Analysis | Research only. Build software only if requested. | Evidence-backed specifications, candidate architectures, and experiments |
+| Reconstruction | Implement the specified behavior independently. | A runnable project and tests that identify differences |
+| Fusion | Map capabilities across products and resolve interface conflicts. | An original combined design and integration tests |
+| Innovation | Start with a user problem, explore alternatives, and assess value and feasibility. | An original prototype |
+
+## Select a depth
+
+Choose the lowest level that meets the goal.
+
+| Level | Focus |
+| --- | --- |
+| L1 | Visual design |
+| L2 | Interaction |
+| L3 | Functionality |
+| L4 | Architecture |
+| L5 | Core algorithms or engines |
+
+For closed-source products at L4 or L5, propose an implementation that could reproduce the observed behavior. Do not promise to identify the actual internal architecture. Report evidence and progress separately for each level studied.

@@ -1,3 +1,5 @@
-# design
-提取构图、层级、比例和视觉规则；用新内容检验规则而非复制素材。
-输出：方法、证据 ID、实验条件、结果、限制及可复现步骤。
+# Design analysis
+
+Identify rules for composition, hierarchy, proportion, and visual style. Test those rules with new content. Do not copy the original assets.
+
+Report the method, evidence IDs, experimental conditions, results, limitations, and steps to reproduce the findings.

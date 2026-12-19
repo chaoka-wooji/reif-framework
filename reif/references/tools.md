@@ -1,0 +1,21 @@
+# 初始工具注册表
+以下仅为候选，不代表已安装。每次记录版本、可用性、权限、失败原因及替代工具。
+- UX/UI 与交互: Playwright、浏览器开发工具
+- 品牌与视觉系统: SVG、图像分析
+- 设计系统与工程化: Figma MCP、Storybook
+- 图形编辑器与画布: Canvas、SVG、Playwright
+- MG 动画与动画引擎: GSAP、Remotion、FFmpeg
+- 创意编程与生成式设计: p5.js、Three.js
+- 节点式程序化系统: Python、图算法库
+- 创意前端与沉浸式网页: GSAP、Lighthouse、Playwright
+- 三维建模与渲染: Blender Python、Three.js
+- 角色 IP 与数字角色: Blender、图像分析
+- 数字影视与视觉叙事: FFmpeg、Blender
+- 音视频与多媒体: FFmpeg、ffprobe
+- 空间计算与沉浸式体验: WebXR、Unity
+- AI Agent 与智能应用: MCP、Agent SDK
+- AIGC 与多模态: ComfyUI、模型 API
+- 自动化与工具集成: n8n、MCP、API
+- Web 与 SaaS 架构: Playwright、数据库测试工具
+- 桌面与系统能力: Electron、Tauri、系统日志
+- 数据可视化与计算: D3.js、Python
